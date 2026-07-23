@@ -1,0 +1,10 @@
+streamlit
+pandas
+python-dotenv
+pydantic
+httpx
+openai
+PyMuPDF
+sentence-transformers
+numpy
+torch

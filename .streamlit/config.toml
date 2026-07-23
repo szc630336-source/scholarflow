@@ -1,0 +1,18 @@
+[server]
+headless = true
+showEmailPrompt = false
+address = "0.0.0.0"
+port = 8501
+maxUploadSize = 200
+maxMessageSize = 200
+fileWatcherType = "poll"
+enableCORS = true
+enableXsrfProtection = true
+
+[client]
+showErrorDetails = "stacktrace"
+toolbarMode = "minimal"
+showErrorLinks = false
+
+[browser]
+gatherUsageStats = false
